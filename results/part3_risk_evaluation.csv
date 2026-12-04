@@ -1,0 +1,7 @@
+model,risk,llm_level,rule_level,notches_apart,evidence_numbers,numbers_found_in_data_pct,mitigations
+"GPT-OSS 120B (OpenAI, open-weight)",market_volatility,Elevated,Moderate,1,9,55.55555555555556,4
+"GPT-OSS 120B (OpenAI, open-weight)",credit,Elevated,Low,2,5,100.0,4
+"GPT-OSS 120B (OpenAI, open-weight)",liquidity,Moderate,Moderate,0,4,100.0,4
+Qwen 3.8 27B (Alibaba Cloud),market_volatility,Elevated,Moderate,1,10,80.0,3
+Qwen 3.8 27B (Alibaba Cloud),credit,Low,Low,0,8,62.5,3
+Qwen 3.8 27B (Alibaba Cloud),liquidity,Low,Moderate,1,5,80.0,3

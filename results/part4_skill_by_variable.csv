@@ -1,0 +1,8 @@
+variable,V0 zero-shot,V1 data-grounded (1 run),V2 optimized prompt (1 run),V3 self-consistency (median of 3),V4 ensemble
+cpi_yoy,5.82,2.17,1.0,0.97,0.79
+fed_funds,3.32,1.0,1.26,1.26,1.4
+gdp,1.33,0.92,1.0,1.0,0.94
+gold,13.18,1.59,1.0,1.0,0.99
+sp500,13.95,2.34,1.07,1.23,1.45
+unrate,1.0,1.0,1.0,1.0,1.0
+wti,1.83,1.41,1.0,1.0,1.21

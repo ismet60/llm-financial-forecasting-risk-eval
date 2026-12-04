@@ -1,0 +1,22 @@
+model,risk,mitigation
+"GPT-OSS 120B (OpenAI, open-weight)",market_volatility,"Increase allocation to lower‑beta and non‑correlated assets (e.g., commodities, real assets, and quality fixed income)."
+"GPT-OSS 120B (OpenAI, open-weight)",market_volatility,Implement dynamic hedges using VIX futures or equity index options to cap downside risk.
+"GPT-OSS 120B (OpenAI, open-weight)",market_volatility,Reduce concentration in high‑beta S&P 500 exposure and consider a modest tilt toward defensive sectors.
+"GPT-OSS 120B (OpenAI, open-weight)",market_volatility,Maintain a cash buffer of 5‑10% of portfolio NAV to take advantage of buying opportunities after sharp corrections.
+"GPT-OSS 120B (OpenAI, open-weight)",credit,Shift a portion of credit exposure toward higher‑quality (AAA‑AA) issuers and reduce high‑yield weightings.
+"GPT-OSS 120B (OpenAI, open-weight)",credit,Use credit default swap (CDS) protection on vulnerable sectors or issuers.
+"GPT-OSS 120B (OpenAI, open-weight)",credit,Shorten duration of corporate bond holdings to lessen refinancing risk in a flat/flattening curve environment.
+"GPT-OSS 120B (OpenAI, open-weight)",credit,Increase monitoring of covenant compliance and earnings trends for existing corporate bond positions.
+"GPT-OSS 120B (OpenAI, open-weight)",liquidity,Hold a liquidity buffer of 8‑12% of total assets in high‑quality cash or Treasury securities.
+"GPT-OSS 120B (OpenAI, open-weight)",liquidity,Stagger bond maturities to avoid concentration in a single funding horizon.
+"GPT-OSS 120B (OpenAI, open-weight)",liquidity,Maintain access to committed lines of credit and repo facilities for short‑term funding needs.
+"GPT-OSS 120B (OpenAI, open-weight)",liquidity,"Continuously monitor NFCI, Treasury curve dynamics, and repo market indicators for early signs of tightening."
+Qwen 3.8 27B (Alibaba Cloud),market_volatility,Increase allocation to low-correlation assets such as commodities or real assets.
+Qwen 3.8 27B (Alibaba Cloud),market_volatility,Implement dynamic hedging using VIX call spreads or inverse ETFs to protect against further drawdowns.
+Qwen 3.8 27B (Alibaba Cloud),market_volatility,Reduce leverage in the portfolio to withstand wider tracking errors during volatile periods.
+Qwen 3.8 27B (Alibaba Cloud),credit,Maintain duration risk controls as bond prices are sensitive to yield changes.
+Qwen 3.8 27B (Alibaba Cloud),credit,Avoid excessive concentration in lower-rated high-yield issuers despite tight spreads.
+Qwen 3.8 27B (Alibaba Cloud),credit,Monitor leading economic indicators for early signs of credit stress.
+Qwen 3.8 27B (Alibaba Cloud),liquidity,"Maintain a buffer of highly liquid assets (T-bills, cash) to ensure immediate access to capital."
+Qwen 3.8 27B (Alibaba Cloud),liquidity,Stress-test portfolio liquidity under scenarios of sudden rate hikes or credit freeze.
+Qwen 3.8 27B (Alibaba Cloud),liquidity,Diversify funding sources to reduce reliance on short-term wholesale funding.

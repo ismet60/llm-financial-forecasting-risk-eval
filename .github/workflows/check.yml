@@ -1,0 +1,21 @@
+name: check
+
+# Lightweight checks only: no API calls, no key needed.
+on: [push, pull_request]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Script compiles
+        run: python -m py_compile sba930_llm_financial_forecasting.py
+      - name: Notebook is valid JSON
+        run: python -c "import json; json.load(open('sba930_llm_financial_forecasting.ipynb'))"
+      - name: Result tables load
+        run: |
+          pip install -q pandas
+          python -c "import glob, pandas as pd; [pd.read_csv(f) for f in glob.glob('results/*.csv')]; pd.read_csv('data/sba930_data_snapshot_2026-11-30.csv', comment='#'); print('ok')"

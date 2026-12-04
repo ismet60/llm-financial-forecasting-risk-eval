@@ -1,0 +1,9 @@
+variable,model,forecasts,mean_error,naive_error,median_skill,direction_pct,coverage_80_pct
+cpi_yoy,"GPT-OSS 120B (OpenAI, open-weight)",3,0.32,0.17,1.32,0.0,33.33
+cpi_yoy,Qwen 3.8 27B (Alibaba Cloud),3,0.46,0.17,3.18,66.67,33.33
+fed_funds,"GPT-OSS 120B (OpenAI, open-weight)",4,0.09,0.09,1.02,50.0,50.0
+fed_funds,Qwen 3.8 27B (Alibaba Cloud),4,0.09,0.09,1.0,50.0,50.0
+gdp,"GPT-OSS 120B (OpenAI, open-weight)",2,1.15,1.05,1.61,50.0,0.0
+gdp,Qwen 3.8 27B (Alibaba Cloud),2,1.25,1.05,0.97,50.0,50.0
+unrate,"GPT-OSS 120B (OpenAI, open-weight)",4,0.08,0.08,1.0,25.0,100.0
+unrate,Qwen 3.8 27B (Alibaba Cloud),4,0.13,0.08,1.0,0.0,75.0

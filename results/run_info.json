@@ -1,0 +1,29 @@
+{
+ "models": [
+  {
+   "name": "GPT-OSS 120B (OpenAI, open-weight)",
+   "provider": "groq",
+   "id": "openai/gpt-oss-120b"
+  },
+  {
+   "name": "Qwen 3.8 27B (Alibaba Cloud)",
+   "provider": "groq",
+   "id": "qwen/qwen3.8-27b"
+  }
+ ],
+ "as_of": "2026-06",
+ "horizon": [
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ],
+ "runs": 3,
+ "data_source": "snapshot of FRED and Yahoo Finance, downloaded 2026-11-30 (data/sba930_data_snapshot_2026-11-30.csv)",
+ "run_date": "2026-12-01 02:20",
+ "rule_levels": {
+  "market_volatility": "Moderate",
+  "credit": "Low",
+  "liquidity": "Moderate"
+ }
+}

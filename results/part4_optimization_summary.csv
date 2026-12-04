@@ -1,0 +1,10 @@
+version,model,forecasts,mean_error,naive_error,median_skill,direction_pct,coverage_80_pct
+V0 zero-shot,"GPT-OSS 120B (OpenAI, open-weight)",25,15.08,2.39,6.12,40.0,20.0
+V0 zero-shot,Qwen 3.8 27B (Alibaba Cloud),25,12.09,2.39,4.61,52.0,16.0
+V1 data-grounded (1 run),"GPT-OSS 120B (OpenAI, open-weight)",25,6.33,2.39,1.55,48.0,40.0
+V1 data-grounded (1 run),Qwen 3.8 27B (Alibaba Cloud),25,2.73,2.39,1.08,56.0,64.0
+V2 optimized prompt (1 run),"GPT-OSS 120B (OpenAI, open-weight)",25,2.39,2.39,1.17,40.0,80.0
+V2 optimized prompt (1 run),Qwen 3.8 27B (Alibaba Cloud),25,2.31,2.39,1.0,32.0,92.0
+V3 self-consistency (median of 3),"GPT-OSS 120B (OpenAI, open-weight)",25,3.15,2.39,1.06,44.0,80.0
+V3 self-consistency (median of 3),Qwen 3.8 27B (Alibaba Cloud),25,2.31,2.39,1.0,32.0,92.0
+V4 ensemble,Ensemble (both models),25,2.59,2.39,1.03,44.0,84.0

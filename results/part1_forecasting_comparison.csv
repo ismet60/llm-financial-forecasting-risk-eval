@@ -1,0 +1,7 @@
+task,variable,model,forecasts,mean_error,naive_error,median_skill,direction_pct,coverage_80_pct
+commodities,gold,"GPT-OSS 120B (OpenAI, open-weight)",4,5.09,3.66,1.32,25.0,100.0
+commodities,gold,Qwen 3.8 27B (Alibaba Cloud),4,4.39,3.66,1.07,50.0,75.0
+commodities,wti,"GPT-OSS 120B (OpenAI, open-weight)",4,31.57,9.06,4.25,50.0,0.0
+commodities,wti,Qwen 3.8 27B (Alibaba Cloud),4,8.5,9.06,0.99,75.0,50.0
+policy_stocks,sp500,"GPT-OSS 120B (OpenAI, open-weight)",4,2.71,1.4,3.04,75.0,75.0
+policy_stocks,sp500,Qwen 3.8 27B (Alibaba Cloud),4,0.88,1.4,0.97,75.0,100.0

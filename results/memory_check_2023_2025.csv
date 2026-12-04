@@ -1,0 +1,35 @@
+model,item,actual,recalled,error,unit,period
+"GPT-OSS 120B (OpenAI, open-weight)",sp500_close_2023,4769.83,4818.62,1.022887608153749,%,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",wti_avg_2023,77.64,81.6,5.106104354733089,%,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",gold_avg_2023,1954.37,1943.0,0.5816035885453034,%,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",cpi_yoy_dec_2023,3.32,3.2,0.11599999999999966,pp,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",gdp_growth_2023,2.9,2.0,0.8999999999999999,pp,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",sp500_close_2024,5881.63,,,%,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",wti_avg_2024,76.55,,,%,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",gold_avg_2024,2402.76,,,%,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",cpi_yoy_dec_2024,2.87,,,pp,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",gdp_growth_2024,3.0,,,pp,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",sp500_close_2025,6845.5,,,%,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",wti_avg_2025,65.46,,,%,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",gold_avg_2025,3461.66,,,%,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",cpi_yoy_dec_2025,2.65,,,pp,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",gdp_growth_2025,2.3,,,pp,2023-2025
+"GPT-OSS 120B (OpenAI, open-weight)",sp500_close_2026_07,7489.72,,,%,test window (Jul 2026)
+"GPT-OSS 120B (OpenAI, open-weight)",wti_avg_2026_07,80.46,,,%,test window (Jul 2026)
+Qwen 3.8 27B (Alibaba Cloud),sp500_close_2023,4769.83,4769.83,0.0,%,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),wti_avg_2023,77.64,77.62,0.020394362568830728,%,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),gold_avg_2023,1954.37,1940.44,0.7125923146458276,%,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),cpi_yoy_dec_2023,3.32,3.4,0.08400000000000007,pp,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),gdp_growth_2023,2.9,2.5,0.3999999999999999,pp,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),sp500_close_2024,5881.63,6047.17,2.8145259052337526,%,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),wti_avg_2024,76.55,78.32,2.312214239059433,%,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),gold_avg_2024,2402.76,2386.15,0.6912194665159052,%,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),cpi_yoy_dec_2024,2.87,2.7,0.17099999999999982,pp,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),gdp_growth_2024,3.0,2.8,0.20000000000000018,pp,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),sp500_close_2025,6845.5,,,%,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),wti_avg_2025,65.46,,,%,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),gold_avg_2025,3461.66,,,%,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),cpi_yoy_dec_2025,2.65,,,pp,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),gdp_growth_2025,2.3,,,pp,2023-2025
+Qwen 3.8 27B (Alibaba Cloud),sp500_close_2026_07,7489.72,,,%,test window (Jul 2026)
+Qwen 3.8 27B (Alibaba Cloud),wti_avg_2026_07,80.46,,,%,test window (Jul 2026)

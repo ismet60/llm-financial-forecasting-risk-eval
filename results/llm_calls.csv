@@ -1,0 +1,43 @@
+model,task,version,run,json_ok,seconds,input_tokens,output_tokens,confidence
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,V0,1,True,4.3,372,945,medium
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,V1,1,True,4.0,1444,710,medium
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,V1,2,True,4.7,1444,1076,medium
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,V1,3,True,24.4,1444,1091,medium
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,V2,1,True,4.3,1655,863,medium
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,V2,2,True,35.5,1655,971,medium
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,V2,3,True,57.4,1655,1429,medium
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,V0,1,True,11.6,501,1065,medium
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,V1,1,True,75.7,1724,3326,medium
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,V1,2,True,21.2,1724,2791,medium
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,V1,3,True,57.4,1724,2333,medium
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,V2,1,True,129.3,2039,1343,medium
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,V2,2,True,40.8,2039,1695,medium
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,V2,3,True,20.1,2039,1835,medium
+"GPT-OSS 120B (OpenAI, open-weight)",economy,V0,1,True,22.3,712,1394,medium
+"GPT-OSS 120B (OpenAI, open-weight)",economy,V1,1,True,79.4,1590,2261,medium
+"GPT-OSS 120B (OpenAI, open-weight)",economy,V1,2,True,25.5,1590,1486,medium
+"GPT-OSS 120B (OpenAI, open-weight)",economy,V1,3,True,12.2,1590,1896,medium
+"GPT-OSS 120B (OpenAI, open-weight)",economy,V2,1,True,70.8,2057,2571,medium
+"GPT-OSS 120B (OpenAI, open-weight)",economy,V2,2,True,74.6,2057,2008,medium
+"GPT-OSS 120B (OpenAI, open-weight)",economy,V2,3,True,65.3,2057,2278,medium
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,V0,1,True,3.4,382,360,medium
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,V1,1,True,3.8,1803,535,medium
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,V1,2,True,3.0,1803,439,medium
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,V1,3,True,47.1,1803,515,medium
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,V2,1,True,3.5,2050,632,medium
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,V2,2,True,85.3,2050,574,medium
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,V2,3,True,35.0,2050,623,medium
+Qwen 3.8 27B (Alibaba Cloud),commodities,V0,1,True,119.2,545,660,medium
+Qwen 3.8 27B (Alibaba Cloud),commodities,V1,1,True,36.9,2303,777,medium
+Qwen 3.8 27B (Alibaba Cloud),commodities,V1,2,True,48.9,2303,634,medium
+Qwen 3.8 27B (Alibaba Cloud),commodities,V1,3,True,155.4,2303,765,medium
+Qwen 3.8 27B (Alibaba Cloud),commodities,V2,1,True,34.6,2674,747,medium
+Qwen 3.8 27B (Alibaba Cloud),commodities,V2,2,True,37.4,2674,812,low
+Qwen 3.8 27B (Alibaba Cloud),commodities,V2,3,True,41.8,2674,753,medium
+Qwen 3.8 27B (Alibaba Cloud),economy,V0,1,True,132.9,809,846,medium
+Qwen 3.8 27B (Alibaba Cloud),economy,V1,1,True,40.5,1922,875,medium
+Qwen 3.8 27B (Alibaba Cloud),economy,V1,2,True,190.4,1922,926,medium
+Qwen 3.8 27B (Alibaba Cloud),economy,V1,3,True,47.9,1922,932,medium
+Qwen 3.8 27B (Alibaba Cloud),economy,V2,1,True,48.4,2451,988,low
+Qwen 3.8 27B (Alibaba Cloud),economy,V2,2,True,101.6,2451,1036,medium
+Qwen 3.8 27B (Alibaba Cloud),economy,V2,3,True,120.3,2451,1101,medium

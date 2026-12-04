@@ -1,0 +1,226 @@
+model,task,variable,period,version,point,low_80,high_80,actual,last_known,error,naive_error,skill,direction_ok,in_80_range
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-07,V0 zero-shot,5250.0,5145.0,5355.0,7489.72,7499.36,29.90392164193054,0.12870975149938071,232.3360995850763,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-08,V0 zero-shot,5300.0,5194.0,5406.0,7686.14,7499.36,31.044711649800814,2.430088444915141,12.77513652425309,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-09,V0 zero-shot,5350.0,5243.0,5457.0,7651.54,7499.36,30.079434989557658,1.9888806697736703,15.123800762255195,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-10,V0 zero-shot,5380.0,5272.0,5488.0,7580.07,7499.36,29.02440214932052,1.0647658926632608,27.258951802750573,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-07,V0 zero-shot,90.0,84.0,96.0,80.46,84.81,11.85682326621925,5.406413124533941,2.1931034482758593,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-08,V0 zero-shot,91.0,85.0,97.0,83.9,84.81,8.462455303933247,1.0846245530393284,7.802197802197826,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-09,V0 zero-shot,92.0,86.0,98.0,97.31,84.81,5.456787586065155,12.8455451649368,0.4248000000000002,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-10,V0 zero-shot,93.0,87.0,99.0,102.07,84.81,8.886058587244042,16.909963750367385,0.5254924681344147,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-07,V0 zero-shot,1970.0,1910.0,2030.0,4078.57,4237.66,51.69875716243684,3.9006318391004613,13.253944308253217,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-08,V0 zero-shot,1985.0,1925.0,2045.0,4465.57,4237.66,55.54878772474734,5.103715763049283,10.883989294019576,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-09,V0 zero-shot,2000.0,1940.0,2060.0,4356.13,4237.66,54.08768792483236,2.719615805772561,19.887988520300453,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-10,V0 zero-shot,2015.0,1955.0,2075.0,4117.29,4237.66,51.06004192077799,2.9235249399483614,17.465232200714482,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-07,V0 zero-shot,2.4,2.2,2.6,3.304,3.464,0.9039999999999999,0.16000000000000014,5.649999999999994,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-08,V0 zero-shot,2.3,2.1,2.5,3.353,3.464,1.0530000000000004,0.11099999999999977,9.48648648648651,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-09,V0 zero-shot,2.2,2.0,2.4,3.717,3.464,1.517,0.2530000000000001,5.996047430830036,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-07,V0 zero-shot,4.2,4.0,4.4,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-08,V0 zero-shot,4.3,4.1,4.5,4.1,4.2,0.20000000000000018,0.10000000000000053,1.9999999999999911,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-09,V0 zero-shot,4.3,4.1,4.5,4.2,4.2,0.09999999999999964,0.0,,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-10,V0 zero-shot,4.2,4.0,4.4,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-07,V0 zero-shot,4.5,4.25,4.75,3.63,3.63,0.8700000000000001,0.0,,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-08,V0 zero-shot,4.5,4.25,4.75,3.63,3.63,0.8700000000000001,0.0,,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-09,V0 zero-shot,4.5,4.25,4.75,3.75,3.63,0.75,0.1200000000000001,6.249999999999995,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-10,V0 zero-shot,4.5,4.25,4.75,3.88,3.63,0.6200000000000001,0.25,2.4800000000000004,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,gdp,2026Q2,V0 zero-shot,1.8,1.5,2.1,2.2,2.5,0.40000000000000013,0.2999999999999998,1.3333333333333346,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,gdp,2026Q3,V0 zero-shot,2.0,1.6,2.4,4.3,2.5,2.3,1.7999999999999998,1.277777777777778,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-07,V0 zero-shot,6450.0,6100.0,6800.0,7489.72,7499.36,13.88196087437181,0.12870975149938071,107.85477178423892,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-08,V0 zero-shot,6500.0,6150.0,6850.0,7686.14,7499.36,15.432193532774582,2.430088444915141,6.350465788628313,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-09,V0 zero-shot,6550.0,6200.0,6900.0,7651.54,7499.36,14.39631760403788,1.9888806697736703,7.238401892495715,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-10,V0 zero-shot,6600.0,6250.0,6950.0,7580.07,7499.36,12.929563975002866,1.0647658926632608,12.143104943625318,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-07,V0 zero-shot,72.5,65.0,80.0,80.46,84.81,9.89311459110116,5.406413124533941,1.829885057471259,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-08,V0 zero-shot,73.0,66.0,81.0,83.9,84.81,12.991656734207394,1.0846245530393284,11.978021978022028,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-09,V0 zero-shot,74.5,67.0,83.0,97.31,84.81,23.44055081697667,12.8455451649368,1.8248,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-10,V0 zero-shot,75.0,68.0,84.0,102.07,84.81,26.521014989712935,16.909963750367385,1.5683661645422948,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-07,V0 zero-shot,2450.0,2300.0,2600.0,4078.57,4237.66,39.92992642028947,3.9006318391004613,10.236784210195509,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-08,V0 zero-shot,2480.0,2320.0,2630.0,4465.57,4237.66,44.46397660321078,5.103715763049283,8.712079329559918,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-09,V0 zero-shot,2510.0,2350.0,2660.0,4356.13,4237.66,42.38004834566461,2.719615805772561,15.583101207056604,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-10,V0 zero-shot,2540.0,2380.0,2690.0,4117.29,4237.66,38.308936217754884,2.9235249399483614,13.103680319016378,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-07,V0 zero-shot,2.6,2.4,2.8,3.304,3.464,0.7039999999999997,0.16000000000000014,4.399999999999994,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-08,V0 zero-shot,2.5,2.3,2.7,3.353,3.464,0.8530000000000002,0.11099999999999977,7.684684684684703,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-09,V0 zero-shot,2.5,2.3,2.7,3.717,3.464,1.217,0.2530000000000001,4.810276679841896,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-07,V0 zero-shot,4.1,3.9,4.3,4.1,4.2,0.0,0.10000000000000053,0.0,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-08,V0 zero-shot,4.1,3.9,4.3,4.1,4.2,0.0,0.10000000000000053,0.0,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-09,V0 zero-shot,4.2,4.0,4.4,4.2,4.2,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-10,V0 zero-shot,4.2,4.0,4.4,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-07,V0 zero-shot,4.25,4.0,4.5,3.63,3.63,0.6200000000000001,0.0,,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-08,V0 zero-shot,4.25,4.0,4.5,3.63,3.63,0.6200000000000001,0.0,,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-09,V0 zero-shot,4.25,4.0,4.5,3.75,3.63,0.5,0.1200000000000001,4.166666666666663,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-10,V0 zero-shot,4.25,4.0,4.5,3.88,3.63,0.3700000000000001,0.25,1.4800000000000004,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,gdp,2026Q2,V0 zero-shot,1.8,1.5,2.1,2.2,2.5,0.40000000000000013,0.2999999999999998,1.3333333333333346,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,gdp,2026Q3,V0 zero-shot,1.9,1.6,2.2,4.3,2.5,2.4,1.7999999999999998,1.3333333333333335,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-07,V1 data-grounded (1 run),7650.0,7500.0,7800.0,7489.72,7499.36,2.139999893186925,0.12870975149938071,16.62655601659849,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-08,V1 data-grounded (1 run),7700.0,7550.0,7850.0,7686.14,7499.36,0.1803245842516487,2.430088444915141,0.07420494699646442,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-09,V1 data-grounded (1 run),7750.0,7600.0,7900.0,7651.54,7499.36,1.2867997814818983,1.9888806697736703,0.6469969772637656,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-10,V1 data-grounded (1 run),7800.0,7650.0,7950.0,7580.07,7499.36,2.901424393178431,1.0647658926632608,2.7249411473175593,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-07,V1 data-grounded (1 run),108.63,91.19,126.07,80.46,84.81,35.01118568232663,5.406413124533941,6.475862068965505,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-08,V1 data-grounded (1 run),115.71,98.27,133.15,83.9,84.81,37.914183551847415,1.0846245530393284,34.95604395604407,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-09,V1 data-grounded (1 run),122.79,105.35,140.23,97.31,84.81,26.184359264207178,12.8455451649368,2.0384,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-10,V1 data-grounded (1 run),129.87,112.43,147.31,102.07,84.81,27.23621044381308,16.909963750367385,1.6106604866743932,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-07,V1 data-grounded (1 run),4323.71,4081.91,4565.51,4078.57,4237.66,6.010439933604176,3.9006318391004613,1.5408888050788883,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-08,V1 data-grounded (1 run),4216.06,3974.26,4457.86,4465.57,4237.66,5.587416611989048,5.103715763049283,1.094774252994601,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-09,V1 data-grounded (1 run),4108.42,3866.62,4350.22,4356.13,4237.66,5.686469412069888,2.719615805772561,2.090909090909087,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-10,V1 data-grounded (1 run),4000.78,3758.98,4242.58,4117.29,4237.66,2.829773953255655,2.9235249399483614,0.9679322090221806,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-07,V1 data-grounded (1 run),3.8,3.4,4.2,3.304,3.464,0.496,0.16000000000000014,3.0999999999999974,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-08,V1 data-grounded (1 run),4.0,3.6,4.4,3.353,3.464,0.6469999999999998,0.11099999999999977,5.828828828828839,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-09,V1 data-grounded (1 run),4.2,3.8,4.6,3.717,3.464,0.4830000000000001,0.2530000000000001,1.9090909090909085,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-07,V1 data-grounded (1 run),4.2,4.0,4.4,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-08,V1 data-grounded (1 run),4.2,4.0,4.4,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-09,V1 data-grounded (1 run),4.2,4.0,4.4,4.2,4.2,0.0,0.0,,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-10,V1 data-grounded (1 run),4.1,3.9,4.3,4.1,4.2,0.0,0.10000000000000053,0.0,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-07,V1 data-grounded (1 run),3.63,3.58,3.68,3.63,3.63,0.0,0.0,,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-08,V1 data-grounded (1 run),3.63,3.58,3.68,3.63,3.63,0.0,0.0,,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-09,V1 data-grounded (1 run),3.63,3.58,3.68,3.75,3.63,0.1200000000000001,0.1200000000000001,1.0,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-10,V1 data-grounded (1 run),3.62,3.57,3.67,3.88,3.63,0.2599999999999998,0.25,1.0399999999999991,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,gdp,2026Q2,V1 data-grounded (1 run),2.0,1.2,2.8,2.2,2.5,0.20000000000000018,0.2999999999999998,0.6666666666666676,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,gdp,2026Q3,V1 data-grounded (1 run),1.5,0.7,2.3,4.3,2.5,2.8,1.7999999999999998,1.5555555555555556,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-07,V1 data-grounded (1 run),7650.0,7300.0,8000.0,7489.72,7499.36,2.139999893186925,0.12870975149938071,16.62655601659849,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-08,V1 data-grounded (1 run),7800.0,7450.0,8150.0,7686.14,7499.36,1.4813677606705014,2.430088444915141,0.6095941749651959,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-09,V1 data-grounded (1 run),7950.0,7600.0,8300.0,7651.54,7499.36,3.900652679068528,1.9888806697736703,1.961230122223679,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-10,V1 data-grounded (1 run),8100.0,7750.0,8450.0,7580.07,7499.36,6.859171485223755,1.0647658926632608,6.441952670053278,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-07,V1 data-grounded (1 run),82.5,75.0,92.0,80.46,84.81,2.535421327367644,5.406413124533941,0.4689655172413798,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-08,V1 data-grounded (1 run),85.0,76.0,95.0,83.9,84.81,1.3110846245530325,1.0846245530393284,1.2087912087912072,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-09,V1 data-grounded (1 run),87.5,77.0,98.0,97.31,84.81,10.081183845442403,12.8455451649368,0.7848000000000003,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-10,V1 data-grounded (1 run),90.0,78.0,102.0,102.07,84.81,11.825217987655524,16.909963750367385,0.6993047508690614,True,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-07,V1 data-grounded (1 run),4350.0,4100.0,4600.0,4078.57,4237.66,6.65502860071054,3.9006318391004613,1.7061411779495907,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-08,V1 data-grounded (1 run),4450.0,4150.0,4700.0,4465.57,4237.66,0.3486676952774161,5.103715763049283,0.06831644070027519,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-09,V1 data-grounded (1 run),4550.0,4200.0,4800.0,4356.13,4237.66,4.4505099710063725,2.719615805772561,1.6364480459187936,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-10,V1 data-grounded (1 run),4650.0,4250.0,4900.0,4117.29,4237.66,12.938364798204644,2.9235249399483614,4.425604386475039,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-07,V1 data-grounded (1 run),3.3,3.0,3.6,3.304,3.464,0.0040000000000000036,0.16000000000000014,0.025,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-08,V1 data-grounded (1 run),3.2,2.9,3.5,3.353,3.464,0.15300000000000002,0.11099999999999977,1.3783783783783816,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-09,V1 data-grounded (1 run),3.1,2.8,3.4,3.717,3.464,0.617,0.2530000000000001,2.4387351778656114,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-07,V1 data-grounded (1 run),4.2,4.1,4.3,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-08,V1 data-grounded (1 run),4.2,4.1,4.3,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-09,V1 data-grounded (1 run),4.2,4.1,4.3,4.2,4.2,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-10,V1 data-grounded (1 run),4.3,4.2,4.4,4.1,4.2,0.20000000000000018,0.10000000000000053,1.9999999999999911,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-07,V1 data-grounded (1 run),3.63,3.63,3.63,3.63,3.63,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-08,V1 data-grounded (1 run),3.63,3.63,3.63,3.63,3.63,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-09,V1 data-grounded (1 run),3.63,3.63,3.63,3.75,3.63,0.1200000000000001,0.1200000000000001,1.0,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-10,V1 data-grounded (1 run),3.63,3.63,3.63,3.88,3.63,0.25,0.25,1.0,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,gdp,2026Q2,V1 data-grounded (1 run),2.0,1.0,3.0,2.2,2.5,0.20000000000000018,0.2999999999999998,0.6666666666666676,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,gdp,2026Q3,V1 data-grounded (1 run),2.2,1.2,3.2,4.3,2.5,2.0999999999999996,1.7999999999999998,1.1666666666666665,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-07,V2 optimized prompt (1 run),7600.0,7151.7,7863.9,7489.72,7499.36,1.472418194538644,0.12870975149938071,11.43983402489693,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-08,V2 optimized prompt (1 run),7700.0,7151.7,7863.9,7686.14,7499.36,0.1803245842516487,2.430088444915141,0.07420494699646442,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-09,V2 optimized prompt (1 run),7750.0,7151.7,7863.9,7651.54,7499.36,1.2867997814818983,1.9888806697736703,0.6469969772637656,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-10,V2 optimized prompt (1 run),7700.0,7151.7,7863.9,7580.07,7499.36,1.5821753624966564,1.0647658926632608,1.485937306405653,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-07,V2 optimized prompt (1 run),89.0,75.9,94.8,80.46,84.81,10.613969674372369,5.406413124533941,1.9632183908045955,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-08,V2 optimized prompt (1 run),90.0,75.9,94.8,83.9,84.81,7.270560190703211,1.0846245530393284,6.703296703296723,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-09,V2 optimized prompt (1 run),90.5,75.9,94.8,97.31,84.81,6.9982530058575705,12.8455451649368,0.5448000000000002,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-10,V2 optimized prompt (1 run),91.0,75.9,94.8,102.07,84.81,10.845498187518364,16.909963750367385,0.6413673232908459,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-07,V2 optimized prompt (1 run),4350.0,4029.8,4456.2,4078.57,4237.66,6.65502860071054,3.9006318391004613,1.7061411779495907,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-08,V2 optimized prompt (1 run),4360.0,4029.8,4456.2,4465.57,4237.66,2.3640878991931538,5.103715763049283,0.46320916151112185,True,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-09,V2 optimized prompt (1 run),4370.0,4029.8,4456.2,4356.13,4237.66,0.31840188424128507,2.719615805772561,0.11707605300919947,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-10,V2 optimized prompt (1 run),4380.0,4029.8,4456.2,4117.29,4237.66,6.380653293792762,2.9235249399483614,2.1825205616017302,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-07,V2 optimized prompt (1 run),3.7,3.25,4.15,3.304,3.464,0.39600000000000035,0.16000000000000014,2.475,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-08,V2 optimized prompt (1 run),3.6,3.04,4.16,3.353,3.464,0.2469999999999999,0.11099999999999977,2.2252252252252287,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-09,V2 optimized prompt (1 run),3.6,2.92,4.28,3.717,3.464,0.11699999999999999,0.2530000000000001,0.46245059288537527,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-07,V2 optimized prompt (1 run),4.2,4.05,4.35,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-08,V2 optimized prompt (1 run),4.2,4.0,4.4,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-09,V2 optimized prompt (1 run),4.2,3.95,4.45,4.2,4.2,0.0,0.0,,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-10,V2 optimized prompt (1 run),4.2,3.9,4.5,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-07,V2 optimized prompt (1 run),3.6,3.48,3.72,3.63,3.63,0.029999999999999805,0.0,,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-08,V2 optimized prompt (1 run),3.5,3.35,3.65,3.63,3.63,0.1299999999999999,0.0,,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-09,V2 optimized prompt (1 run),3.5,3.3,3.7,3.75,3.63,0.25,0.1200000000000001,2.0833333333333317,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-10,V2 optimized prompt (1 run),3.5,3.26,3.74,3.88,3.63,0.3799999999999999,0.25,1.5199999999999996,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,gdp,2026Q2,V2 optimized prompt (1 run),2.6,-0.38,5.58,2.2,2.5,0.3999999999999999,0.2999999999999998,1.333333333333334,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,gdp,2026Q3,V2 optimized prompt (1 run),2.7,-3.25,8.65,4.3,2.5,1.5999999999999996,1.7999999999999998,0.8888888888888887,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-07,V2 optimized prompt (1 run),7550.0,7200.0,7900.0,7489.72,7499.36,0.8048364958903637,0.12870975149938071,6.2531120331953725,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-08,V2 optimized prompt (1 run),7600.0,7150.0,8050.0,7686.14,7499.36,1.1207185921672038,2.430088444915141,0.461184280972267,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-09,V2 optimized prompt (1 run),7650.0,7100.0,8200.0,7651.54,7499.36,0.020126667311416574,1.9888806697736703,0.010119595216191095,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-10,V2 optimized prompt (1 run),7700.0,7050.0,8350.0,7580.07,7499.36,1.5821753624966564,1.0647658926632608,1.485937306405653,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-07,V2 optimized prompt (1 run),84.81,75.9,94.8,80.46,84.81,5.406413124533941,5.406413124533941,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-08,V2 optimized prompt (1 run),84.81,75.9,94.8,83.9,84.81,1.0846245530393284,1.0846245530393284,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-09,V2 optimized prompt (1 run),84.81,67.8,106.0,97.31,84.81,12.8455451649368,12.8455451649368,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-10,V2 optimized prompt (1 run),84.81,67.8,106.0,102.07,84.81,16.909963750367385,16.909963750367385,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-07,V2 optimized prompt (1 run),4237.66,4029.8,4456.2,4078.57,4237.66,3.9006318391004613,3.9006318391004613,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-08,V2 optimized prompt (1 run),4237.66,4029.8,4456.2,4465.57,4237.66,5.103715763049283,5.103715763049283,1.0,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-09,V2 optimized prompt (1 run),4237.66,3832.2,4686.0,4356.13,4237.66,2.719615805772561,2.719615805772561,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-10,V2 optimized prompt (1 run),4237.66,3832.2,4686.0,4117.29,4237.66,2.9235249399483614,2.9235249399483614,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-07,V2 optimized prompt (1 run),3.46,3.01,3.91,3.304,3.464,0.15600000000000014,0.16000000000000014,0.975,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-08,V2 optimized prompt (1 run),3.46,2.57,4.35,3.353,3.464,0.10699999999999976,0.11099999999999977,0.9639639639639639,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-09,V2 optimized prompt (1 run),3.46,2.57,4.35,3.717,3.464,0.2570000000000001,0.2530000000000001,1.0158102766798418,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-07,V2 optimized prompt (1 run),4.2,4.05,4.35,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-08,V2 optimized prompt (1 run),4.2,3.9,4.5,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-09,V2 optimized prompt (1 run),4.2,3.9,4.5,4.2,4.2,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-10,V2 optimized prompt (1 run),4.2,3.9,4.5,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-07,V2 optimized prompt (1 run),3.63,3.51,3.75,3.63,3.63,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-08,V2 optimized prompt (1 run),3.63,3.39,3.87,3.63,3.63,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-09,V2 optimized prompt (1 run),3.63,3.39,3.87,3.75,3.63,0.1200000000000001,0.1200000000000001,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-10,V2 optimized prompt (1 run),3.63,3.39,3.87,3.88,3.63,0.25,0.25,1.0,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,gdp,2026Q2,V2 optimized prompt (1 run),2.5,-0.48,5.48,2.2,2.5,0.2999999999999998,0.2999999999999998,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,gdp,2026Q3,V2 optimized prompt (1 run),2.5,-3.45,8.45,4.3,2.5,1.7999999999999998,1.7999999999999998,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-07,V3 self-consistency (median of 3),4100.0,4029.8,4456.2,4078.57,4237.66,0.5254292558421171,3.9006318391004613,0.1347036268778671,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-08,V3 self-consistency (median of 3),4050.0,4029.8,4456.2,4465.57,4237.66,9.306090823791806,5.103715763049283,1.8233951998595936,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-09,V3 self-consistency (median of 3),4030.0,4029.8,4456.2,4356.13,4237.66,7.486691168537213,2.719615805772561,2.7528488224867003,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,gold,2026-10,V3 self-consistency (median of 3),4030.0,4029.8,4456.2,4117.29,4237.66,2.120083841555974,2.9235249399483614,0.7251806928636707,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-07,V3 self-consistency (median of 3),82.0,75.9,94.8,80.46,84.81,1.9139945314442037,5.406413124533941,0.35402298850574787,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-08,V3 self-consistency (median of 3),80.5,75.9,94.8,83.9,84.81,4.052443384982128,1.0846245530393284,3.7362637362637567,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-09,V3 self-consistency (median of 3),79.0,75.9,94.8,97.31,84.81,18.816154557599425,12.8455451649368,1.4648,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",commodities,wti,2026-10,V3 self-consistency (median of 3),78.0,75.9,94.8,102.07,84.81,23.58185558930145,16.909963750367385,1.394553881807648,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-07,V3 self-consistency (median of 3),3.4,2.95,3.85,3.304,3.464,0.09600000000000009,0.16000000000000014,0.6,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-08,V3 self-consistency (median of 3),3.3,2.85,3.75,3.353,3.464,0.05300000000000038,0.11099999999999977,0.4774774774774819,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,cpi_yoy,2026-09,V3 self-consistency (median of 3),3.3,2.85,3.75,3.717,3.464,0.41700000000000026,0.2530000000000001,1.648221343873518,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-07,V3 self-consistency (median of 3),3.6,3.48,3.72,3.63,3.63,0.029999999999999805,0.0,,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-08,V3 self-consistency (median of 3),3.5,3.38,3.65,3.63,3.63,0.1299999999999999,0.0,,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-09,V3 self-consistency (median of 3),3.5,3.33,3.69,3.75,3.63,0.25,0.1200000000000001,2.0833333333333317,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,fed_funds,2026-10,V3 self-consistency (median of 3),3.5,3.28,3.74,3.88,3.63,0.3799999999999999,0.25,1.5199999999999996,False,0.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,gdp,2026Q2,V3 self-consistency (median of 3),2.4,-0.58,5.38,2.2,2.5,0.19999999999999973,0.2999999999999998,0.6666666666666662,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,gdp,2026Q3,V3 self-consistency (median of 3),2.3,-3.25,7.95,4.3,2.5,2.0,1.7999999999999998,1.1111111111111112,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-07,V3 self-consistency (median of 3),4.2,4.05,4.35,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-08,V3 self-consistency (median of 3),4.2,4.0,4.4,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-09,V3 self-consistency (median of 3),4.2,3.95,4.45,4.2,4.2,0.0,0.0,,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",economy,unrate,2026-10,V3 self-consistency (median of 3),4.2,3.9,4.45,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-07,V3 self-consistency (median of 3),7600.0,7151.7,7863.9,7489.72,7499.36,1.472418194538644,0.12870975149938071,11.43983402489693,False,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-08,V3 self-consistency (median of 3),7700.0,7151.7,7863.9,7686.14,7499.36,0.1803245842516487,2.430088444915141,0.07420494699646442,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-09,V3 self-consistency (median of 3),7800.0,7151.7,7863.9,7651.54,7499.36,1.9402630058785557,1.9888806697736703,0.975555263503744,True,1.0
+"GPT-OSS 120B (OpenAI, open-weight)",policy_stocks,sp500,2026-10,V3 self-consistency (median of 3),7850.0,7151.7,7863.9,7580.07,7499.36,3.5610489085193184,1.0647658926632608,3.344443067773512,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-07,V3 self-consistency (median of 3),4237.66,4029.8,4456.2,4078.57,4237.66,3.9006318391004613,3.9006318391004613,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-08,V3 self-consistency (median of 3),4237.66,4029.8,4456.2,4465.57,4237.66,5.103715763049283,5.103715763049283,1.0,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-09,V3 self-consistency (median of 3),4237.66,3900.0,4456.2,4356.13,4237.66,2.719615805772561,2.719615805772561,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,gold,2026-10,V3 self-consistency (median of 3),4237.66,3832.2,4686.0,4117.29,4237.66,2.9235249399483614,2.9235249399483614,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-07,V3 self-consistency (median of 3),84.81,75.9,94.8,80.46,84.81,5.406413124533941,5.406413124533941,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-08,V3 self-consistency (median of 3),84.81,75.9,94.8,83.9,84.81,1.0846245530393284,1.0846245530393284,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-09,V3 self-consistency (median of 3),84.81,69.0,99.0,97.31,84.81,12.8455451649368,12.8455451649368,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),commodities,wti,2026-10,V3 self-consistency (median of 3),84.81,67.8,106.0,102.07,84.81,16.909963750367385,16.909963750367385,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-07,V3 self-consistency (median of 3),3.46,3.01,3.91,3.304,3.464,0.15600000000000014,0.16000000000000014,0.975,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-08,V3 self-consistency (median of 3),3.46,2.57,4.35,3.353,3.464,0.10699999999999976,0.11099999999999977,0.9639639639639639,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,cpi_yoy,2026-09,V3 self-consistency (median of 3),3.46,2.57,4.35,3.717,3.464,0.2570000000000001,0.2530000000000001,1.0158102766798418,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-07,V3 self-consistency (median of 3),3.63,3.51,3.75,3.63,3.63,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-08,V3 self-consistency (median of 3),3.63,3.39,3.87,3.63,3.63,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-09,V3 self-consistency (median of 3),3.63,3.39,3.87,3.75,3.63,0.1200000000000001,0.1200000000000001,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,fed_funds,2026-10,V3 self-consistency (median of 3),3.63,3.39,3.87,3.88,3.63,0.25,0.25,1.0,False,0.0
+Qwen 3.8 27B (Alibaba Cloud),economy,gdp,2026Q2,V3 self-consistency (median of 3),2.5,-0.48,5.48,2.2,2.5,0.2999999999999998,0.2999999999999998,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,gdp,2026Q3,V3 self-consistency (median of 3),2.5,-3.45,8.45,4.3,2.5,1.7999999999999998,1.7999999999999998,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-07,V3 self-consistency (median of 3),4.2,4.05,4.35,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-08,V3 self-consistency (median of 3),4.2,3.9,4.5,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-09,V3 self-consistency (median of 3),4.2,3.9,4.5,4.2,4.2,0.0,0.0,,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),economy,unrate,2026-10,V3 self-consistency (median of 3),4.2,3.9,4.5,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-07,V3 self-consistency (median of 3),7550.0,7200.0,7900.0,7489.72,7499.36,0.8048364958903637,0.12870975149938071,6.2531120331953725,False,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-08,V3 self-consistency (median of 3),7600.0,7150.0,8050.0,7686.14,7499.36,1.1207185921672038,2.430088444915141,0.461184280972267,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-09,V3 self-consistency (median of 3),7650.0,7100.0,8200.0,7651.54,7499.36,0.020126667311416574,1.9888806697736703,0.010119595216191095,True,1.0
+Qwen 3.8 27B (Alibaba Cloud),policy_stocks,sp500,2026-10,V3 self-consistency (median of 3),7700.0,7050.0,8350.0,7580.07,7499.36,1.5821753624966564,1.0647658926632608,1.485937306405653,True,1.0
+Ensemble (both models),commodities,gold,2026-07,V4 ensemble,4168.83,4029.8,4456.2,4078.57,4237.66,2.213030547471289,3.9006318391004613,0.5673518134389335,True,1.0
+Ensemble (both models),commodities,gold,2026-08,V4 ensemble,4143.83,4029.8,4456.2,4465.57,4237.66,7.204903293420545,5.103715763049283,1.411697599929797,False,0.0
+Ensemble (both models),commodities,gold,2026-09,V4 ensemble,4133.83,3964.9,4456.2,4356.13,4237.66,5.103153487154887,2.719615805772561,1.8764244112433501,False,1.0
+Ensemble (both models),commodities,gold,2026-10,V4 ensemble,4133.83,3931.0,4571.1,4117.29,4237.66,0.4017205491961937,2.9235249399483614,0.13740965356816465,True,1.0
+Ensemble (both models),commodities,wti,2026-07,V4 ensemble,83.405,75.9,94.8,80.46,84.81,3.6602038279890725,5.406413124533941,0.677011494252874,True,1.0
+Ensemble (both models),commodities,wti,2026-08,V4 ensemble,82.655,75.9,94.8,83.9,84.81,1.4839094159714,1.0846245530393284,1.3681318681318784,True,1.0
+Ensemble (both models),commodities,wti,2026-09,V4 ensemble,81.905,72.45,96.9,97.31,84.81,15.830849861268112,12.8455451649368,1.2324,False,0.0
+Ensemble (both models),commodities,wti,2026-10,V4 ensemble,81.405,71.85,100.4,102.07,84.81,20.24590966983442,16.909963750367385,1.197276940903824,False,0.0
+Ensemble (both models),economy,cpi_yoy,2026-07,V4 ensemble,3.4299999999999997,2.98,3.88,3.304,3.464,0.1259999999999999,0.16000000000000014,0.7874999999999986,True,1.0
+Ensemble (both models),economy,cpi_yoy,2026-08,V4 ensemble,3.38,2.71,4.05,3.353,3.464,0.02699999999999969,0.11099999999999977,0.24324324324324098,True,1.0
+Ensemble (both models),economy,cpi_yoy,2026-09,V4 ensemble,3.38,2.71,4.05,3.717,3.464,0.3370000000000002,0.2530000000000001,1.33201581027668,False,1.0
+Ensemble (both models),economy,fed_funds,2026-07,V4 ensemble,3.615,3.495,3.7350000000000003,3.63,3.63,0.01499999999999968,0.0,,False,1.0
+Ensemble (both models),economy,fed_funds,2026-08,V4 ensemble,3.565,3.385,3.76,3.63,3.63,0.06499999999999995,0.0,,False,1.0
+Ensemble (both models),economy,fed_funds,2026-09,V4 ensemble,3.565,3.3600000000000003,3.7800000000000002,3.75,3.63,0.18500000000000005,0.1200000000000001,1.5416666666666659,False,1.0
+Ensemble (both models),economy,fed_funds,2026-10,V4 ensemble,3.565,3.335,3.805,3.88,3.63,0.31499999999999995,0.25,1.2599999999999998,False,0.0
+Ensemble (both models),economy,gdp,2026Q2,V4 ensemble,2.45,-0.53,5.43,2.2,2.5,0.25,0.2999999999999998,0.8333333333333338,True,1.0
+Ensemble (both models),economy,gdp,2026Q3,V4 ensemble,2.4,-3.35,8.2,4.3,2.5,1.9,1.7999999999999998,1.0555555555555556,False,1.0
+Ensemble (both models),economy,unrate,2026-07,V4 ensemble,4.2,4.05,4.35,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Ensemble (both models),economy,unrate,2026-08,V4 ensemble,4.2,3.95,4.45,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Ensemble (both models),economy,unrate,2026-09,V4 ensemble,4.2,3.925,4.475,4.2,4.2,0.0,0.0,,True,1.0
+Ensemble (both models),economy,unrate,2026-10,V4 ensemble,4.2,3.9,4.475,4.1,4.2,0.10000000000000053,0.10000000000000053,1.0,False,1.0
+Ensemble (both models),policy_stocks,sp500,2026-07,V4 ensemble,7575.0,7175.85,7881.95,7489.72,7499.36,1.138627345214504,0.12870975149938071,8.846473029046152,False,1.0
+Ensemble (both models),policy_stocks,sp500,2026-08,V4 ensemble,7650.0,7150.85,7956.95,7686.14,7499.36,0.4701970039577776,2.430088444915141,0.1934896669879013,True,1.0
+Ensemble (both models),policy_stocks,sp500,2026-09,V4 ensemble,7725.0,7125.85,8031.95,7651.54,7499.36,0.9600681692835695,1.9888806697736703,0.4827178341437764,True,1.0
+Ensemble (both models),policy_stocks,sp500,2026-10,V4 ensemble,7775.0,7100.85,8106.95,7580.07,7499.36,2.5716121355079875,1.0647658926632608,2.415190187089583,True,1.0
